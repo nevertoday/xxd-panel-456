@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 456｜White Silhouette Blocks: keeps the photograph above and turns the subject and its space into pure white negative shapes on blocks of straight lines, arcs and diagonal cuts. Each white shape lies half on a block and half on a low-value warm ground; hues follow the photo, vivid beside greyed, with strong value contrast and a warm, calm feeling. An offset grid balances an upper-left masthead, in a deeper shade of the ground, against a lower-right block, with even margins and a vertical standfirst on the right. The title names an object or action, not a musing; any language, and Chinese in simplified characters, set like a periodical spine. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-456 or asks for white silhouette blocks or a warm geometric periodical cover from a photo.",
+  "short_description": "白剪影色块：把主体压成纯白负形，用暖调几何色块配成期刊封面",
+  "zh-CN": {
+    "name": "白剪影色块",
+    "tagline": "把主体压成纯白负形，用暖调几何色块配成期刊封面。",
+    "look": "上半留着原照片，真实的摄影风貌还在。下半把主体压成纯白负形，空间收成直线、圆弧和斜切的单色块，配成图底单元，硬边平涂、剪裁清楚，白形一半压在色块上，一半落在底色上。底色随照片改变，是托着中高明度色块的低明度暖调，鲜亮和含灰并置，明度对比强，感觉温厚、沉静。错位网格上，左上的大号刊名标题用底色更深的同类色，与右下色块对角配重，右缘竖排着导语；标题写照片里的具体物件或动作，不写感悟，语种不限，用到中文时用简体，字像期刊书脊上的字，图文和留白大致相当，四周页边匀齐，不碰画边。",
+    "traits": [
+      "纯白负形",
+      "直线圆弧斜切色块",
+      "低明度暖调底",
+      "硬边平涂与图底互叠",
+      "刊名标题与竖排导语"
+    ],
+    "good": [
+      "轮廓清楚、能压成白形的单个主体：一个人、一只狗、一棵树、一只杯子",
+      "空间能收成直线、圆弧和斜面的景物：拱窗、花瓶、坡地、走廊",
+      "光和影分得开、主体不跟背景缠在一起的照片"
+    ],
+    "poor": [
+      "轮廓认不出，或人和东西挤成一堆的照片",
+      "想留着全部细节、渐变、纹理或手绘笔触的需求",
+      "想要冷色或高调白底，或把标题写成感悟的需求"
+    ]
+  },
+  "en": {
+    "name": "White Silhouette Blocks",
+    "tagline": "Presses the subject into pure white shapes on warm geometric blocks, set like a periodical cover.",
+    "look": "The upper half keeps the photograph in its true photographic look. The lower half presses the subject into pure white negative shapes and reduces the space to single-colour blocks of straight lines, arcs and diagonal cuts, paired as figure-ground units, in hard-edge flat colour with precise cut-outs, each white shape half over a block and half on the ground. The ground is a low-value warm tint that follows the photo and carries mid-to-high-value blocks, vivid beside greyed, with strong value contrast and a warm, calm feeling. On an offset grid, a large masthead title in a deeper shade of the ground sits at the upper left against a block at the lower right, with a vertical standfirst along the right edge; the title names a specific object or action and does not muse; any language is allowed, and Chinese, when used, is in simplified characters, set like lettering on a periodical spine; artwork and empty ground are roughly equal, with even margins and nothing touching the edge.",
+    "traits": [
+      "Pure white negative shapes",
+      "Straight, arc and diagonal blocks",
+      "Low-value warm ground",
+      "Hard-edge flat figure-ground",
+      "Masthead title and vertical standfirst"
+    ],
+    "good": [
+      "A single subject with a clear outline: a person, a dog, a tree, a cup",
+      "A place that reduces to lines, arcs and slopes: an arched window, vases, a hill, a corridor",
+      "A photo where light and shadow separate the subject from the background"
+    ],
+    "poor": [
+      "A subject whose outline is lost, or people and things packed into a crowd",
+      "A request to keep every detail, a gradient, texture, or a drawn brush mark",
+      "A request for a cool or high-key white ground, or a title written as a musing"
+    ]
+  },
+  "ja": {
+    "name": "白い剪影色面",
+    "tagline": "写真の主体を純白の負形にし、暖色の幾何色面で雑誌の表紙のように組みます。",
+    "look": "上半分は元の写真のまま、実際の写真の見え方を残します。下半分では主体を純白の負形に押し、空間を直線と円弧と斜めの切り口による単色の面にまとめ、図と地の単位に組み、硬い平塗りと正確な切り抜きで、白い形は半分が色面に乗り、半分が地の色に落ちます。地の色は写真に合わせて変わる低明度の暖色で、中から高の明度の色面を載せ、鮮やかな色と灰みを並べ、明度の対比が強く、温かく落ち着いています。ずらした格子の上で、左上の大きな誌名風の題は地色より濃い同系色で右下の色面と対角に釣り合い、右端に縦の導入が走り、題は写真の具体的な物や動作から取って感想は書かず、言語は自由、中国語なら簡体字、字は雑誌の背のように置き、図と余白はおおむね同量で、周囲の余白を揃えて端に触れません。",
+    "traits": [
+      "純白の負形",
+      "直線と円弧と斜切の色面",
+      "低明度の暖色地",
+      "硬い平塗りと図地",
+      "誌名の題と縦の導入"
+    ],
+    "good": [
+      "輪郭がはっきりした単体：人、犬、木、カップ",
+      "直線や円弧や斜面にまとめられる空間：アーチ窓、花瓶、坂、回廊",
+      "光と影が分かれ、主体が背景に溶けない写真"
+    ],
+    "poor": [
+      "輪郭が読めない写真、人や物が一塊に詰まった写真",
+      "細部、グラデーション、質感、手描きの筆致を残したい場合",
+      "冷たい地や明るい白地、題を感想にしたい場合"
+    ]
+  },
+  "ko": {
+    "name": "흰 실루엣 색면",
+    "tagline": "사진 속 주체를 순백 실루엣으로 누르고, 따뜻한 기하 색면으로 잡지 표지처럼 구성합니다.",
+    "look": "위쪽은 원래 사진을 그대로 두어 실제 사진의 모습이 남는다. 아래쪽은 주체를 순백 실루엣으로 누르고, 공간은 직선과 호와 빗면으로 자른 단색 면으로 줄여 형태와 바탕을 짝으로 맞추며, 경계가 단단한 평칠과 정확한 오려내기로 흰 형태가 반은 색면 위에, 반은 바탕색 위에 놓인다. 바탕은 사진을 따라 바뀌는 낮은 명도의 따뜻한 색으로 중간에서 높은 명도의 색면을 받치고, 선명한 색과 회색 기운이 나란히 있으며, 명도 대비가 세고 따뜻하고 고요하다. 어긋난 격자 위에서 왼쪽 위의 큰 제호는 바탕보다 짙은 같은 계열 색으로 오른쪽 아래 색면과 대각으로 균형을 이루고, 오른쪽 가장자리에는 세로 소개 글이 서며, 제목은 사진 속 구체적인 사물이나 동작을 부르고 감상을 쓰지 않으며, 언어는 가리지 않고 중국어를 쓰면 간체이며, 글자는 잡지 책등처럼 두고, 그림과 여백은 비슷하며, 고른 여백이 가장자리에 닿지 않는다.",
+    "traits": [
+      "순백 실루엣",
+      "직선과 호와 빗면 색면",
+      "낮은 명도의 따뜻한 바탕",
+      "단단한 평칠과 형태-바탕",
+      "제호와 세로 소개"
+    ],
+    "good": [
+      "윤곽이 분명한 하나의 주체: 사람, 개, 나무, 컵",
+      "직선과 호와 빗면으로 줄일 수 있는 공간: 아치창, 꽃병, 비탈, 복도",
+      "빛과 그림자가 갈라져 주체가 배경에 묻히지 않는 사진"
+    ],
+    "poor": [
+      "윤곽이 읽히지 않거나 사람과 물건이 한데 뭉친 사진",
+      "세부, 그라데이션, 질감, 손그림 붓질을 남기고 싶은 경우",
+      "차가운 바탕이나 밝은 흰 바탕, 또는 제목을 감상으로 쓰고 싶은 경우"
+    ]
+  },
+  "ar": {
+    "name": "كتل الظل الأبيض",
+    "tagline": "يضغط عنصر الصورة إلى أشكال بيضاء على كتل هندسية دافئة كغلاف مجلة.",
+    "look": "يُبقي النصف العلوي الصورة على هيئتها الفوتوغرافية الحقيقية. يضغط النصف السفلي العنصر إلى أشكال بيضاء سالبة صافية، ويختزل المكان إلى مساحات بلون واحد من خطوط مستقيمة وأقواس وقطوع مائلة، تتزاوج في وحدات من الشكل والأرض، بطلاء مسطح ذي حواف صلبة وقص دقيق، فيقع كل شكل أبيض نصفه فوق المساحة ونصفه على الأرضية. الأرضية لون دافئ منخفض القيمة يتبع ألوان الصورة ويحمل مساحات متوسطة إلى عالية القيمة، يجتمع فيها الزاهي مع المائل إلى الرمادي، بتباين قوي في القيمة وإحساس دافئ هادئ. على شبكة مزاحة يوازن عنوان كبير بأسلوب ترويسة المجلة في أعلى اليسار، بدرجة أغمق من لون الأرضية، كتلة لونية في أسفل اليمين، ويمتد تقديم عمودي على الحافة اليمنى؛ يسمي العنوان شيئًا أو حركة بعينها في الصورة ولا يكتب خواطر، واللغة غير مقيدة، والصينية إن استُعملت فبالحروف المبسطة، والحروف كحروف كعب مجلة، والرسم والفراغ متعادلان تقريبًا، وهوامش الصفحة مستوية لا يلمسها الرسم ولا الكتابة.",
+    "traits": [
+      "أشكال بيضاء سالبة",
+      "مساحات مستقيمة ومقوسة ومائلة",
+      "أرضية دافئة منخفضة القيمة",
+      "طلاء مسطح وتراكب الشكل والأرض",
+      "عنوان ترويسة وتقديم عمودي"
+    ],
+    "good": [
+      "عنصر واحد واضح المحيط: شخص، كلب، شجرة، فنجان",
+      "مكان يُختزل إلى خطوط وأقواس ومنحدرات: نافذة مقوسة، مزهريات، تل، رواق",
+      "صورة يفصل فيها الضوء والظل العنصر عن الخلفية"
+    ],
+    "poor": [
+      "عنصر يضيع محيطه، أو أشخاص وأشياء ملتصقة في زحام",
+      "طلب الإبقاء على كل التفاصيل أو التدرج أو الملمس أو ضربات الرسم",
+      "طلب أرضية باردة أو بيضاء عالية الإضاءة، أو عنوان مكتوب كخاطرة"
+    ]
+  }
+}
